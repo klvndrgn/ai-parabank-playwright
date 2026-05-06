@@ -1,0 +1,29 @@
+{
+  "name": "ai-parabank-playwright",
+  "version": "1.0.0",
+  "description": "ParaBank AI QA Automation Framework - Playwright + TypeScript + DeepSeek",
+  "author": "",
+  "license": "ISC",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:chromium": "npx playwright test --project=chromium",
+    "test:debug": "npx playwright test --debug",
+    "test:report": "npx playwright show-report",
+    "ai:test-plan": "tsx scripts/ai-test-plan.ts",
+    "ai:test-data": "tsx scripts/ai-test-data.ts",
+    "ai:analyze": "tsx scripts/analyze-failures.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "openai": "^5.8.0",
+    "zod": "^3.25.11"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0"
+  }
+}
